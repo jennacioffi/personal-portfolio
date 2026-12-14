@@ -251,19 +251,13 @@ function Recommendations() {
 
                       {/* Public recommendation quote */}
                       <Box
-                        sx={{
-                          display: 'flex',
-                          // alignItems: 'center',
-                          height: '100%',
-                          overflow: 'scroll',
-                        }}
+            
                       >
                         <Typography
                           variant="body1"
                           sx={{
                             textAlign: 'center',
-                            maxWidth: '100%',
-                            overflowY: 'auto',
+              
                           }}
                         >
                           {recommendation.quote}
